@@ -46,8 +46,8 @@ Here is the list of supported element types:
 - td
 - geogebra
 - injection
-- exercise
-- exercise-group
+- exercise (not handled by converter, but by separate function)
+- exercise-group (not handled by converter, but by separate function)
 - video
 - code
 - equations
