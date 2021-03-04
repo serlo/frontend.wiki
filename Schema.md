@@ -15,6 +15,7 @@ Every entity belongs to a content type. These are the supported types:
 | `GroupedExercise` | A single exercise that is part of a exercise group.                                                                          | `/53209`  |
 | `Course`          | Meta-entity of a course, redirects to first page.                                                                            | `/51979`  |
 | `Event`           | Information about an upcoming event.                                                                                         | `/145590` |
+| `Solution`           | Not for end-users, but relevant for author tools                                                                                         | `/195107` |
 
 ## Schema
 
