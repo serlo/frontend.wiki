@@ -12,7 +12,7 @@ const StyledDiv = styled.div`
 
 after:
 
-```
+```jsx
 <div className="flex"></div>
 ```
 
