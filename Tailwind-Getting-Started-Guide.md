@@ -1,3 +1,21 @@
+### Basic
+
+before:
+
+```jsx
+<StyledDiv></StyledDiv>
+
+const StyledDiv = styled.div`
+  display: flex;
+`
+```
+
+after:
+
+```
+<div className="flex"></div>
+```
+
 ### Spacing
 
 ```jsx
