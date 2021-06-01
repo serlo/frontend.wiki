@@ -1,3 +1,7 @@
+### Official Docs
+- [Cheatsheet](https://tailwindcomponents.com/cheatsheet/)
+- [Docs](https://tailwindcss.com/docs)
+
 ### Basic
 
 before:
