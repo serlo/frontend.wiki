@@ -5,6 +5,7 @@ List of useful plugins for vs code:
 - Tailwind CSS IntelliSense `bradlc.vscode-tailwindcss`
 - PostCSS Language Support `csstools.postcss` (useful for editing global css file)
 - vscode-styled-components `jpoissonnier.vscode-styled-components`
+- VSCode GraphQL `graphql.vscode-graphql`
 
 My vs code config:
 
