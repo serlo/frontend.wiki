@@ -1,4 +1,4 @@
-List of useful plugins for VSCode:
+List of useful plugins for [VS Code](https://code.visualstudio.com/):
 
 - Prettier - Code formatter `esbenp.prettier-vscode`
 - ESLint `dbaeumer.vscode-eslint`
@@ -9,7 +9,7 @@ List of useful plugins for VSCode:
 - styled-jsx `blanu.vscode-styled-jsx`
 - styled-jsx Language Server `Divlo.vscode-styled-jsx-languageserver`
 
-Sample VSCode config:
+Sample VS Code config:
 
 ```
 {
