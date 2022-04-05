@@ -1,4 +1,4 @@
-List of useful plugins for vs code:
+List of useful plugins for VSCode:
 
 - Prettier - Code formatter `esbenp.prettier-vscode`
 - ESLint `dbaeumer.vscode-eslint`
@@ -6,8 +6,10 @@ List of useful plugins for vs code:
 - PostCSS Language Support `csstools.postcss` (useful for editing global css file)
 - vscode-styled-components `jpoissonnier.vscode-styled-components`
 - VSCode GraphQL `graphql.vscode-graphql`
+- styled-jsx `blanu.vscode-styled-jsx`
+- styled-jsx Language Server `Divlo.vscode-styled-jsx-languageserver`
 
-My vs code config:
+Sample VSCode config:
 
 ```
 {
