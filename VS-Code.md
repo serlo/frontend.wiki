@@ -13,6 +13,7 @@ To install a plugin in VS Code, launch VS Code Quick Open (Ctrl+P), paste the fo
 - styled-jsx Language Server `Divlo.vscode-styled-jsx-languageserver`
 
 To configure the extension, launch VS Code Quick Open (Ctrl+P) and open the `settings.json`.
+
 Sample VS Code config:
 
 ```
