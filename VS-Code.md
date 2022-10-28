@@ -1,5 +1,8 @@
 List of useful plugins for [VS Code](https://code.visualstudio.com/):
 
+To install a plugin in VS Code, launch VS Code Quick Open (Ctrl+P), paste the following command, and press enter.
+
+`ext install` + 
 - Prettier - Code formatter `esbenp.prettier-vscode`
 - ESLint `dbaeumer.vscode-eslint`
 - Tailwind CSS IntelliSense `bradlc.vscode-tailwindcss`
@@ -9,6 +12,7 @@ List of useful plugins for [VS Code](https://code.visualstudio.com/):
 - styled-jsx `blanu.vscode-styled-jsx`
 - styled-jsx Language Server `Divlo.vscode-styled-jsx-languageserver`
 
+To configure the extension, launch VS Code Quick Open (Ctrl+P) and open the `settings.json`.
 Sample VS Code config:
 
 ```
