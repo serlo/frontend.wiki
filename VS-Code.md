@@ -41,6 +41,7 @@ Sample VS Code config:
     "strings": true,
     "other": true
   },
-  "tailwindCSS.lint.cssConflict": "ignore"
+  "tailwindCSS.lint.cssConflict": "ignore",
+  "tailwindCSS.experimental.classRegex": ["tw`([^`]*)"]
 }
 ```
