@@ -36,9 +36,9 @@ Sample VS Code config:
   "[jsonc]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
-  "eslint.validate": ["typescript"],
+  "eslint.validate": ["typescript", "javascript"],
   "editor.codeActionsOnSave": {
-    "source.fixAll": true
+    "source.fixAll.eslint": true
   },
   "typescript.tsdk": "node_modules/typescript/lib",
   "editor.quickSuggestions": {
