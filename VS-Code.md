@@ -45,6 +45,6 @@ Sample VS Code config:
     "other": true
   },
   "tailwindCSS.lint.cssConflict": "ignore",
-  "tailwindCSS.experimental.classRegex": ["tw`([^`]*)"]
+  "tailwindCSS.experimental.classRegex": ["cn\\(([^)]*)\\)"]
 }
 ```
