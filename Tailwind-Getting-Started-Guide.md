@@ -28,10 +28,10 @@ You can use it for conditional classes and multiple lines to make complex styles
 **Example with a lot of classNames**
 ```tsx
 <button
-  className={cn(`
-    mt-10 block inline-block w-full border border-transparent px-[22px] py-2 py-2
-    text-lg font-bold shadow-menu transition-all hover:border-black focus-visible:border-black
-  `)}
+  className={cn(
+    `mt-10 block inline-block w-full border border-transparent px-[22px] py-2 py-2
+    text-lg font-bold shadow-menu transition-all hover:border-black focus-visible:border-black`
+  )}
 >
   👍 
 </button>
