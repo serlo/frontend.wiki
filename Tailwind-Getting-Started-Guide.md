@@ -23,6 +23,7 @@ Usually just using a string is enough.
 ```
 
 For everything more complex we have the `cn` helper. It's basically a wrapper around [clsx](https://github.com/lukeed/clsx).
+
 You can use it for conditional classes and multiple lines to make complex styles more readable.
 
 **Example with a lot of classNames**
