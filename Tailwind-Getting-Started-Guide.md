@@ -1,8 +1,58 @@
-### Official Docs
+## Official Docs
 - [Cheatsheet](https://tailwindcomponents.com/cheatsheet/)
 - [Docs](https://tailwindcss.com/docs)
 
-### Basic
+## Working with tailwind in the frontend
+
+### Setup
+First make sure [to setup VSCode correctly](https://github.com/serlo/frontend/wiki/VS-Code). 
+
+For the best tailwind experience you should have at least `Prettier` and `Tailwind CSS IntelliSense` installed and add this setting to your config:
+```
+"tailwindCSS.experimental.classRegex": ["cn\\(([^)]*)\\)"]
+```
+
+### Getting started
+
+Usually just using a string is enough.
+
+```tsx
+<div className="bg-brand-100 p-3">
+  👋
+</div>
+```
+
+For everything more complex we have the `cn` helper. It's basically a wrapper around [clsx](https://github.com/lukeed/clsx).
+You can use it for conditional classes and multiple lines to make complex styles more readable.
+
+**Example with a lot of classNames**
+```tsx
+<button
+  className={cn(`
+    mt-10 block inline-block w-full border border-transparent px-[22px] py-2 py-2
+    text-lg font-bold shadow-menu transition-all hover:border-black focus-visible:border-black
+  `)}
+>
+  👍 
+</button>
+```
+The indentation has to be done manually unfortunately, but Prettier sorts the classNames automatically even across the lines.
+
+**Example with conditionals**
+```tsx
+<div
+  className={cn(
+    'text-base italic',
+    inlineFeedback ? 'ml-3 inline-block' : 'mt-5'
+  )}
+>
+  👋 
+</div>
+```
+Like in `clsx` you can pass multiple arguments to `cn`. Even different types are supported so you can mix and match template strings, strings and conditionals.
+
+
+## Move from `styled` or styled components to tailwind
 
 before:
 
