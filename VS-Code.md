@@ -7,7 +7,6 @@ To install a plugin in VS Code, launch VS Code Quick Open (Ctrl+P), paste the fo
 - ESLint `dbaeumer.vscode-eslint`
 - Tailwind CSS IntelliSense `bradlc.vscode-tailwindcss`
 - PostCSS Language Support `csstools.postcss` (useful for editing global css file)
-- vscode-styled-components `jpoissonnier.vscode-styled-components`
 - VSCode GraphQL `graphql.vscode-graphql`
 - styled-jsx `blanu.vscode-styled-jsx`
 - styled-jsx Language Server `Divlo.vscode-styled-jsx-languageserver`
