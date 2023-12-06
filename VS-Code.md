@@ -36,6 +36,7 @@ Sample VS Code config:
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
   "eslint.validate": ["typescript", "javascript"],
+  "eslint.workingDirectories": [{ "mode": "auto" }]
   "editor.codeActionsOnSave": {
     "source.fixAll.eslint": true
   },
