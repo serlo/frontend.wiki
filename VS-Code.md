@@ -49,3 +49,17 @@ Sample VS Code config:
   "tailwindCSS.experimental.classRegex": ["cn\\(([^)]*)\\)"]
 }
 ```
+
+
+### Conventional Commit Snippet
+We have recently adopted https://www.conventionalcommits.org/en/v1.0.0/ for our commits. Press Ctrl/Cmd+Shift+P => Configure User Snippets => Plain text (or git commit) and paste in the following snippet.
+
+```JSON
+"Conventional Commit": {
+  "prefix": "cc",
+  "body": [
+    "${1|fix,feat,build,chore,ci,docs,refactor,test|}${2:(${3:scope})}: ${4:summary}",
+  ],
+  "description": "Conventional Commit message template"
+},
+```
