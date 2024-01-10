@@ -58,7 +58,7 @@ We have recently adopted https://www.conventionalcommits.org/en/v1.0.0/ for our 
 "Conventional Commit": {
   "prefix": "cc",
   "body": [
-    "${1|fix,feat,build,chore,ci,docs,refactor,test|}${2:(${3:scope})}: ${4:summary}",
+    "${1|fix,feat,style,refactor,test,docs,build,chore,ci|}${2:(${3:scope})}: ${4:summary}",
   ],
   "description": "Conventional Commit message template"
 },
